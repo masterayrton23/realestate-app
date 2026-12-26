@@ -1,0 +1,19 @@
+:root{--ink:#14302e;--paper:#fff;--ground:#e6eeeb;--line:#9db3ad;--pen:#1d3fa8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif}
+header,main{max-width:680px;margin:auto;padding:0 16px}
+header{padding-top:40px}
+h1{font-size:2rem;line-height:1.15;margin:24px 0 8px}
+form{background:var(--paper);padding:28px;margin:24px 0 48px;border-top:8px solid var(--ink)}
+fieldset{border:0;padding:0;margin:0 0 28px}
+legend{font-weight:700;font-size:1.2rem;margin-bottom:12px}
+label{display:block;font-weight:600;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:4px;padding:10px;font:inherit;font-weight:400;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));column-gap:16px}
+.terms{max-height:150px;overflow:auto;border:1px solid var(--line);padding:0 14px;margin-bottom:14px}
+.check{display:flex;gap:10px;align-items:flex-start}
+.check input{width:20px;height:20px;margin:2px 0 0;flex:none}
+.sign{border:0;border-bottom:2px solid var(--ink);border-radius:0;font:600 2.2rem Caveat,cursive;color:var(--pen)}
+button{width:100%;padding:14px;font:700 1rem "Public Sans",sans-serif;background:var(--ink);color:#fff;border:0;border-radius:4px;cursor:pointer}
+button:disabled{opacity:.6}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}

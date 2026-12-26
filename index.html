@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client registration | Harbor & Lot Realty</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <strong>Harbor &amp; Lot Realty</strong>
+  <h1>Register as a property client</h1>
+  <p>Tell us who you are and what you’re looking for, then sign below.</p>
+</header>
+<main>
+<form id="form">
+  <fieldset>
+    <legend>Your details</legend>
+    <label>Full legal name<input name="fullName" autocomplete="name" required maxlength="120"></label>
+    <div class="row">
+      <label>Email<input type="email" name="email" autocomplete="email" required maxlength="160"></label>
+      <label>Mobile number<input type="tel" name="phone" autocomplete="tel" required maxlength="30"></label>
+    </div>
+    <label>Home address<input name="address" autocomplete="street-address" required maxlength="250"></label>
+    <label>Date of birth<input type="date" name="birthDate" required></label>
+  </fieldset>
+  <fieldset>
+    <legend>What you’re looking for</legend>
+    <div class="row">
+      <label>I want to
+        <select name="interest" required><option value="">Choose one</option><option>Buy</option><option>Rent</option><option>Sell</option><option>Lease out</option></select>
+      </label>
+      <label>Budget or asking price<input name="budget" maxlength="60"></label>
+    </div>
+    <label>Preferred location or property notes<textarea name="notes" rows="3" maxlength="1000"></textarea></label>
+  </fieldset>
+  <fieldset>
+    <legend>Terms and signature</legend>
+    <div class="terms" tabindex="0">
+      <p><b>Terms and conditions</b></p>
+      <p>1. The information I give is true and complete.</p>
+      <p>2. Harbor &amp; Lot Realty may use it to contact me and to process my property inquiry. It will not be sold.</p>
+      <p>3. Submitting this form does not reserve a property or create a sale or lease contract.</p>
+      <p>4. I may ask to see, correct or delete my information.</p>
+      <p>5. My typed name is my electronic signature.</p>
+    </div>
+    <label class="check"><input type="checkbox" name="agreed" required> I have read and agree to the terms and conditions.</label>
+    <label>Type your full name to sign<input class="sign" name="signature" required maxlength="120" autocomplete="off"></label>
+  </fieldset>
+  <button>Sign and submit</button>
+  <p id="status" role="status"></p>
+</form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
